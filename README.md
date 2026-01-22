@@ -19,3 +19,9 @@ Users interact via a **text-based chat interface** hosted on Cloudflare Pages. *
 1. Install dependencies:
 ```bash
 npm install
+```
+## Start the Worker locally:
+```
+npm start
+```
+## Open your browser at http://localhost:8787 to access the chat UI.
